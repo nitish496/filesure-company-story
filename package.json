@@ -1,0 +1,32 @@
+{
+  "name": "filesure-company-story",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node src/build.ts data/raw/filings.json data/out/company-story.json",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web/tsconfig.json",
+    "test": "node --test test/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "dev": "vite",
+    "preview": "vite preview",
+    "build:site": "npm run build && vite build"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "ajv": "^8.21.0",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@fontsource-variable/public-sans": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "lenis": "^1.3.32",
+    "three": "^0.188.0"
+  }
+}

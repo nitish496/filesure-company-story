@@ -1,0 +1,561 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompanyStory",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "source",
+    "company",
+    "summary",
+    "years",
+    "events",
+    "issues",
+    "rejected"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "recordCount",
+        "disclaimer"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "recordCount": {
+          "type": "integer"
+        },
+        "disclaimer": {
+          "type": "string"
+        }
+      }
+    },
+    "company": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revenueCagrPct",
+        "cagrFrom",
+        "cagrTo"
+      ],
+      "properties": {
+        "revenueCagrPct": {
+          "$ref": "#/$defs/metric"
+        },
+        "cagrFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cagrTo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "years": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/year"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    },
+    "rejected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "index",
+          "id",
+          "reason"
+        ],
+        "properties": {
+          "index": {
+            "type": "integer"
+          },
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fy": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "metric": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value"
+          ],
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "caveat": {
+              "$ref": "#/$defs/caveat"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": "null"
+            },
+            "reason": {
+              "$ref": "#/$defs/reason"
+            }
+          }
+        }
+      ]
+    },
+    "version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "filedOn",
+        "revenueInr",
+        "profitInr",
+        "reported",
+        "revised",
+        "current"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": "string"
+        },
+        "filedOn": {
+          "$ref": "#/$defs/date"
+        },
+        "revenueInr": {
+          "type": "integer"
+        },
+        "profitInr": {
+          "type": "integer"
+        },
+        "reported": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "revenue",
+            "profit",
+            "unit"
+          ],
+          "properties": {
+            "revenue": {
+              "type": "string"
+            },
+            "profit": {
+              "type": "string"
+            },
+            "unit": {
+              "enum": [
+                "rupees",
+                "lakhs",
+                "crores"
+              ]
+            }
+          }
+        },
+        "revised": {
+          "type": "boolean"
+        },
+        "current": {
+          "type": "boolean"
+        }
+      }
+    },
+    "accounts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "filedOn",
+        "revenueInr",
+        "profitInr",
+        "reported",
+        "revised",
+        "status"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": "string"
+        },
+        "filedOn": {
+          "$ref": "#/$defs/date"
+        },
+        "revenueInr": {
+          "type": "integer"
+        },
+        "profitInr": {
+          "type": "integer"
+        },
+        "reported": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "revenue",
+            "profit",
+            "unit"
+          ],
+          "properties": {
+            "revenue": {
+              "type": "string"
+            },
+            "profit": {
+              "type": "string"
+            },
+            "unit": {
+              "enum": [
+                "rupees",
+                "lakhs",
+                "crores"
+              ]
+            }
+          }
+        },
+        "revised": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "suspect"
+          ]
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "filedOn",
+        "fy",
+        "title",
+        "details",
+        "sourceRows",
+        "issueIds"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "incorporation",
+            "accounts",
+            "annual_return",
+            "share_allotment",
+            "loan_registered",
+            "loan_repaid",
+            "director_left",
+            "director_joined",
+            "unrecognised"
+          ]
+        },
+        "filedOn": {
+          "$ref": "#/$defs/date"
+        },
+        "fy": {
+          "$ref": "#/$defs/fy"
+        },
+        "title": {
+          "type": "string"
+        },
+        "details": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "form": {
+              "type": "string"
+            },
+            "directors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "capitalInr": {
+              "type": "integer"
+            },
+            "revenueInr": {
+              "type": "integer"
+            },
+            "profitInr": {
+              "type": "integer"
+            },
+            "unit": {
+              "enum": [
+                "rupees",
+                "lakhs",
+                "crores"
+              ]
+            },
+            "revised": {
+              "type": "boolean"
+            },
+            "shareholders": {
+              "type": "integer"
+            },
+            "shares": {
+              "type": "integer"
+            },
+            "raisedInr": {
+              "type": "integer"
+            },
+            "lender": {
+              "type": "string"
+            },
+            "amountInr": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "sourceRows": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "issueIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "year": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fy",
+        "accountsState",
+        "accounts",
+        "versions",
+        "metrics",
+        "shareholders",
+        "eventIds",
+        "issueIds"
+      ],
+      "properties": {
+        "fy": {
+          "$ref": "#/$defs/fy"
+        },
+        "accountsState": {
+          "enum": [
+            "reported",
+            "missing",
+            "conflict",
+            "unreadable",
+            "not_yet_expected"
+          ]
+        },
+        "accounts": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/accounts"
+            }
+          ]
+        },
+        "versions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/version"
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "marginPct",
+            "revenueGrowthPct"
+          ],
+          "properties": {
+            "marginPct": {
+              "$ref": "#/$defs/metric"
+            },
+            "revenueGrowthPct": {
+              "$ref": "#/$defs/metric"
+            }
+          }
+        },
+        "shareholders": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "eventIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "issueIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "code",
+        "severity",
+        "message",
+        "sourceRows"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "code": {
+          "$ref": "#/$defs/issueCode"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "sourceRows": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "issueCode": {
+      "enum": [
+        "ACCOUNTS_CONFLICT",
+        "BEFORE_INCORPORATION",
+        "CONFLICTING_ID",
+        "DIRECTOR_ALREADY_LISTED",
+        "DIRECTOR_NOT_LISTED",
+        "DUPLICATE_RECORD",
+        "FILED_BEFORE_YEAR_END",
+        "ID_DATE_ORDER",
+        "IGNORED_YEAR",
+        "LARGE_CHANGE",
+        "LATE_FILING",
+        "MISSING_ACCOUNTS",
+        "MISSING_ANNUAL_RETURN",
+        "MULTIPLE_INCORPORATION",
+        "NEGATIVE_REVENUE",
+        "NORMALISED_DATE",
+        "PARTIAL_FIRST_YEAR",
+        "POSSIBLE_DUPLICATE",
+        "PROFIT_EXCEEDS_REVENUE",
+        "REJECTED_RECORD",
+        "REPAID_BEFORE_REGISTERED",
+        "REPAYMENT_WITHOUT_LOAN",
+        "RETURNS_CONFLICT",
+        "REVISED_ACCOUNTS",
+        "SUSPECT_SCALE",
+        "UNKNOWN_FIELD",
+        "UNKNOWN_FORM",
+        "UNREADABLE_ACCOUNTS",
+        "UNREADABLE_VERSION"
+      ]
+    },
+    "reason": {
+      "enum": [
+        "no_accounts",
+        "no_previous_year",
+        "previous_year_unavailable",
+        "current_year_suspect",
+        "previous_year_suspect",
+        "revenue_not_positive",
+        "base_not_positive",
+        "not_enough_years",
+        "large_change_between"
+      ]
+    },
+    "caveat": {
+      "enum": [
+        "previous_year_partial",
+        "suspect_figures",
+        "endpoints_only"
+      ]
+    }
+  }
+}

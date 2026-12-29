@@ -1,0 +1,896 @@
+{
+  "schemaVersion": "1.0",
+  "source": {
+    "sha256": "ba2e47f2f4185975d3f34483f1397baf8e0a6db06c57d84d1baddd862dadff1c",
+    "recordCount": 19,
+    "disclaimer": "This company and every figure are made up."
+  },
+  "company": {
+    "name": "Tarangini Packaging Private Limited"
+  },
+  "summary": {
+    "revenueCagrPct": {
+      "value": 42.04,
+      "caveat": "endpoints_only"
+    },
+    "cagrFrom": "2017-18",
+    "cagrTo": "2024-25"
+  },
+  "years": [
+    {
+      "fy": "2016-17",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1014",
+        "filedOn": "2017-10-28",
+        "revenueInr": 1840000,
+        "profitInr": -310000,
+        "reported": {
+          "revenue": "1840000",
+          "profit": "-310000",
+          "unit": "rupees"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1014",
+          "filedOn": "2017-10-28",
+          "revenueInr": 1840000,
+          "profitInr": -310000,
+          "reported": {
+            "revenue": "1840000",
+            "profit": "-310000",
+            "unit": "rupees"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": -16.85
+        },
+        "revenueGrowthPct": {
+          "value": null,
+          "reason": "no_previous_year"
+        }
+      },
+      "shareholders": 2,
+      "eventIds": [
+        "S1001",
+        "S1014",
+        "S1015"
+      ],
+      "issueIds": [
+        "PARTIAL_FIRST_YEAR:2016-17"
+      ]
+    },
+    {
+      "fy": "2017-18",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1042",
+        "filedOn": "2018-10-30",
+        "revenueInr": 9640000,
+        "profitInr": 410000,
+        "reported": {
+          "revenue": "96.4",
+          "profit": "4.1",
+          "unit": "lakhs"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1042",
+          "filedOn": "2018-10-30",
+          "revenueInr": 9640000,
+          "profitInr": 410000,
+          "reported": {
+            "revenue": "96.4",
+            "profit": "4.1",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 4.25
+        },
+        "revenueGrowthPct": {
+          "value": 423.91,
+          "caveat": "previous_year_partial"
+        }
+      },
+      "shareholders": 2,
+      "eventIds": [
+        "S1042",
+        "S1043"
+      ],
+      "issueIds": []
+    },
+    {
+      "fy": "2018-19",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1081",
+        "filedOn": "2019-10-29",
+        "revenueInr": 21470000,
+        "profitInr": 1820000,
+        "reported": {
+          "revenue": "214.7",
+          "profit": "18.2",
+          "unit": "lakhs"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1081",
+          "filedOn": "2019-10-29",
+          "revenueInr": 21470000,
+          "profitInr": 1820000,
+          "reported": {
+            "revenue": "214.7",
+            "profit": "18.2",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 8.48
+        },
+        "revenueGrowthPct": {
+          "value": 122.72
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1077",
+        "S1081"
+      ],
+      "issueIds": [
+        "DUPLICATE_RECORD:S1081",
+        "MISSING_ANNUAL_RETURN:2018-19",
+        "NORMALISED_DATE:S1081"
+      ]
+    },
+    {
+      "fy": "2019-20",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1129",
+        "filedOn": "2021-01-12",
+        "revenueInr": 19830000,
+        "profitInr": -2260000,
+        "reported": {
+          "revenue": "198.3",
+          "profit": "-22.6",
+          "unit": "lakhs"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1129",
+          "filedOn": "2021-01-12",
+          "revenueInr": 19830000,
+          "profitInr": -2260000,
+          "reported": {
+            "revenue": "198.3",
+            "profit": "-22.6",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": -11.4
+        },
+        "revenueGrowthPct": {
+          "value": -7.64
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1190",
+        "S1102",
+        "S1129"
+      ],
+      "issueIds": [
+        "LATE_FILING:2019-20",
+        "MISSING_ANNUAL_RETURN:2019-20",
+        "REPAID_BEFORE_REGISTERED:S1190"
+      ]
+    },
+    {
+      "fy": "2020-21",
+      "accountsState": "missing",
+      "accounts": null,
+      "versions": [],
+      "metrics": {
+        "marginPct": {
+          "value": null,
+          "reason": "no_accounts"
+        },
+        "revenueGrowthPct": {
+          "value": null,
+          "reason": "no_accounts"
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1130",
+        "S1131"
+      ],
+      "issueIds": [
+        "MISSING_ACCOUNTS:2020-21",
+        "MISSING_ANNUAL_RETURN:2020-21"
+      ]
+    },
+    {
+      "fy": "2021-22",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1171",
+        "filedOn": "2022-12-15",
+        "revenueInr": 41290000,
+        "profitInr": 2980000,
+        "reported": {
+          "revenue": "412.9",
+          "profit": "29.8",
+          "unit": "lakhs"
+        },
+        "revised": true,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1166",
+          "filedOn": "2022-10-27",
+          "revenueInr": 40290000,
+          "profitInr": 3150000,
+          "reported": {
+            "revenue": "402.9",
+            "profit": "31.5",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": false
+        },
+        {
+          "sourceId": "S1171",
+          "filedOn": "2022-12-15",
+          "revenueInr": 41290000,
+          "profitInr": 2980000,
+          "reported": {
+            "revenue": "412.9",
+            "profit": "29.8",
+            "unit": "lakhs"
+          },
+          "revised": true,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 7.22
+        },
+        "revenueGrowthPct": {
+          "value": null,
+          "reason": "previous_year_unavailable"
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1166",
+        "S1171"
+      ],
+      "issueIds": [
+        "MISSING_ANNUAL_RETURN:2021-22",
+        "REVISED_ACCOUNTS:2021-22"
+      ]
+    },
+    {
+      "fy": "2022-23",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1204",
+        "filedOn": "2023-10-29",
+        "revenueInr": 63800000,
+        "profitInr": 5400000,
+        "reported": {
+          "revenue": "6.38",
+          "profit": "0.54",
+          "unit": "crores"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1204",
+          "filedOn": "2023-10-29",
+          "revenueInr": 63800000,
+          "profitInr": 5400000,
+          "reported": {
+            "revenue": "6.38",
+            "profit": "0.54",
+            "unit": "crores"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 8.46
+        },
+        "revenueGrowthPct": {
+          "value": 54.52
+        }
+      },
+      "shareholders": 5,
+      "eventIds": [
+        "S1204",
+        "S1205"
+      ],
+      "issueIds": []
+    },
+    {
+      "fy": "2023-24",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1239",
+        "filedOn": "2024-10-30",
+        "revenueInr": 891000,
+        "profitInr": 77000,
+        "reported": {
+          "revenue": "8.91",
+          "profit": "0.77",
+          "unit": "lakhs"
+        },
+        "revised": false,
+        "status": "suspect"
+      },
+      "versions": [
+        {
+          "sourceId": "S1239",
+          "filedOn": "2024-10-30",
+          "revenueInr": 891000,
+          "profitInr": 77000,
+          "reported": {
+            "revenue": "8.91",
+            "profit": "0.77",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 8.64,
+          "caveat": "suspect_figures"
+        },
+        "revenueGrowthPct": {
+          "value": null,
+          "reason": "current_year_suspect"
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1239"
+      ],
+      "issueIds": [
+        "MISSING_ANNUAL_RETURN:2023-24",
+        "SUSPECT_SCALE:2023-24"
+      ]
+    },
+    {
+      "fy": "2024-25",
+      "accountsState": "reported",
+      "accounts": {
+        "sourceId": "S1266",
+        "filedOn": "2025-10-30",
+        "revenueInr": 112460000,
+        "profitInr": 10230000,
+        "reported": {
+          "revenue": "1124.6",
+          "profit": "102.3",
+          "unit": "lakhs"
+        },
+        "revised": false,
+        "status": "ok"
+      },
+      "versions": [
+        {
+          "sourceId": "S1266",
+          "filedOn": "2025-10-30",
+          "revenueInr": 112460000,
+          "profitInr": 10230000,
+          "reported": {
+            "revenue": "1124.6",
+            "profit": "102.3",
+            "unit": "lakhs"
+          },
+          "revised": false,
+          "current": true
+        }
+      ],
+      "metrics": {
+        "marginPct": {
+          "value": 9.1
+        },
+        "revenueGrowthPct": {
+          "value": null,
+          "reason": "previous_year_suspect"
+        }
+      },
+      "shareholders": null,
+      "eventIds": [
+        "S1266"
+      ],
+      "issueIds": [
+        "MISSING_ANNUAL_RETURN:2024-25"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "S1001",
+      "type": "incorporation",
+      "filedOn": "2016-07-11",
+      "fy": "2016-17",
+      "title": "Company incorporated",
+      "details": {
+        "directors": [
+          "Meera Joshi",
+          "Arvind Rao"
+        ],
+        "capitalInr": 100000
+      },
+      "sourceRows": [
+        0
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1014",
+      "type": "accounts",
+      "filedOn": "2017-10-28",
+      "fy": "2016-17",
+      "title": "Accounts for FY2016-17",
+      "details": {
+        "unit": "rupees",
+        "revenueInr": 1840000,
+        "profitInr": -310000,
+        "revised": false
+      },
+      "sourceRows": [
+        1
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1015",
+      "type": "annual_return",
+      "filedOn": "2017-11-26",
+      "fy": "2016-17",
+      "title": "Annual return for FY2016-17",
+      "details": {
+        "shareholders": 2
+      },
+      "sourceRows": [
+        2
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1042",
+      "type": "accounts",
+      "filedOn": "2018-10-30",
+      "fy": "2017-18",
+      "title": "Accounts for FY2017-18",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 9640000,
+        "profitInr": 410000,
+        "revised": false
+      },
+      "sourceRows": [
+        3
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1043",
+      "type": "annual_return",
+      "filedOn": "2018-11-29",
+      "fy": "2017-18",
+      "title": "Annual return for FY2017-18",
+      "details": {
+        "shareholders": 2
+      },
+      "sourceRows": [
+        4
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1077",
+      "type": "share_allotment",
+      "filedOn": "2019-02-15",
+      "fy": "2018-19",
+      "title": "Shares allotted",
+      "details": {
+        "shares": 15000,
+        "raisedInr": 4500000
+      },
+      "sourceRows": [
+        5
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1190",
+      "type": "loan_repaid",
+      "filedOn": "2019-06-30",
+      "fy": "2019-20",
+      "title": "Loan repaid: Sample Bank",
+      "details": {
+        "lender": "Sample Bank",
+        "amountInr": 12000000
+      },
+      "sourceRows": [
+        14
+      ],
+      "issueIds": [
+        "ID_DATE_ORDER:S1190",
+        "REPAID_BEFORE_REGISTERED:S1190"
+      ]
+    },
+    {
+      "id": "S1081",
+      "type": "accounts",
+      "filedOn": "2019-10-29",
+      "fy": "2018-19",
+      "title": "Accounts for FY2018-19",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 21470000,
+        "profitInr": 1820000,
+        "revised": false
+      },
+      "sourceRows": [
+        6,
+        7
+      ],
+      "issueIds": [
+        "DUPLICATE_RECORD:S1081",
+        "NORMALISED_DATE:S1081"
+      ]
+    },
+    {
+      "id": "S1102",
+      "type": "loan_registered",
+      "filedOn": "2020-01-20",
+      "fy": "2019-20",
+      "title": "Loan registered: Sample Bank",
+      "details": {
+        "lender": "Sample Bank",
+        "amountInr": 12000000
+      },
+      "sourceRows": [
+        8
+      ],
+      "issueIds": [
+        "REPAID_BEFORE_REGISTERED:S1190"
+      ]
+    },
+    {
+      "id": "S1130",
+      "type": "director_left",
+      "filedOn": "2020-12-02",
+      "fy": "2020-21",
+      "title": "Director left: Arvind Rao",
+      "details": {
+        "name": "Arvind Rao"
+      },
+      "sourceRows": [
+        10
+      ],
+      "issueIds": [
+        "ID_DATE_ORDER:S1130"
+      ]
+    },
+    {
+      "id": "S1131",
+      "type": "director_joined",
+      "filedOn": "2020-12-02",
+      "fy": "2020-21",
+      "title": "Director joined: Farah Khan",
+      "details": {
+        "name": "Farah Khan"
+      },
+      "sourceRows": [
+        11
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1129",
+      "type": "accounts",
+      "filedOn": "2021-01-12",
+      "fy": "2019-20",
+      "title": "Accounts for FY2019-20",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 19830000,
+        "profitInr": -2260000,
+        "revised": false
+      },
+      "sourceRows": [
+        9
+      ],
+      "issueIds": [
+        "LATE_FILING:2019-20"
+      ]
+    },
+    {
+      "id": "S1166",
+      "type": "accounts",
+      "filedOn": "2022-10-27",
+      "fy": "2021-22",
+      "title": "Accounts for FY2021-22",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 40290000,
+        "profitInr": 3150000,
+        "revised": false
+      },
+      "sourceRows": [
+        12
+      ],
+      "issueIds": [
+        "REVISED_ACCOUNTS:2021-22"
+      ]
+    },
+    {
+      "id": "S1171",
+      "type": "accounts",
+      "filedOn": "2022-12-15",
+      "fy": "2021-22",
+      "title": "Revised accounts for FY2021-22",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 41290000,
+        "profitInr": 2980000,
+        "note": "Revised",
+        "revised": true
+      },
+      "sourceRows": [
+        13
+      ],
+      "issueIds": [
+        "REVISED_ACCOUNTS:2021-22"
+      ]
+    },
+    {
+      "id": "S1204",
+      "type": "accounts",
+      "filedOn": "2023-10-29",
+      "fy": "2022-23",
+      "title": "Accounts for FY2022-23",
+      "details": {
+        "unit": "crores",
+        "revenueInr": 63800000,
+        "profitInr": 5400000,
+        "revised": false
+      },
+      "sourceRows": [
+        15
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1205",
+      "type": "annual_return",
+      "filedOn": "2023-11-28",
+      "fy": "2022-23",
+      "title": "Annual return for FY2022-23",
+      "details": {
+        "shareholders": 5
+      },
+      "sourceRows": [
+        16
+      ],
+      "issueIds": []
+    },
+    {
+      "id": "S1239",
+      "type": "accounts",
+      "filedOn": "2024-10-30",
+      "fy": "2023-24",
+      "title": "Accounts for FY2023-24",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 891000,
+        "profitInr": 77000,
+        "revised": false
+      },
+      "sourceRows": [
+        17
+      ],
+      "issueIds": [
+        "SUSPECT_SCALE:2023-24"
+      ]
+    },
+    {
+      "id": "S1266",
+      "type": "accounts",
+      "filedOn": "2025-10-30",
+      "fy": "2024-25",
+      "title": "Accounts for FY2024-25",
+      "details": {
+        "unit": "lakhs",
+        "revenueInr": 112460000,
+        "profitInr": 10230000,
+        "revised": false
+      },
+      "sourceRows": [
+        18
+      ],
+      "issueIds": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "DUPLICATE_RECORD:S1081",
+      "code": "DUPLICATE_RECORD",
+      "severity": "info",
+      "message": "S1081 appears 2 times with the same content. Counted once.",
+      "sourceRows": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ID_DATE_ORDER:S1130",
+      "code": "ID_DATE_ORDER",
+      "severity": "info",
+      "message": "S1130 is dated 2020-12-02, earlier than S1129 (2021-01-12).",
+      "sourceRows": [
+        10
+      ]
+    },
+    {
+      "id": "ID_DATE_ORDER:S1190",
+      "code": "ID_DATE_ORDER",
+      "severity": "info",
+      "message": "S1190 is dated 2019-06-30, earlier than S1171 (2022-12-15).",
+      "sourceRows": [
+        14
+      ]
+    },
+    {
+      "id": "LATE_FILING:2019-20",
+      "code": "LATE_FILING",
+      "severity": "info",
+      "message": "FY2019-20 accounts were filed on 2021-01-12, more than nine months after year end.",
+      "sourceRows": [
+        9
+      ]
+    },
+    {
+      "id": "MISSING_ACCOUNTS:2020-21",
+      "code": "MISSING_ACCOUNTS",
+      "severity": "warning",
+      "message": "No accounts for FY2020-21 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2018-19",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2018-19 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2019-20",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2019-20 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2020-21",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2020-21 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2021-22",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2021-22 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2023-24",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2023-24 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "MISSING_ANNUAL_RETURN:2024-25",
+      "code": "MISSING_ANNUAL_RETURN",
+      "severity": "info",
+      "message": "No annual return for FY2024-25 in this file.",
+      "sourceRows": []
+    },
+    {
+      "id": "NORMALISED_DATE:S1081",
+      "code": "NORMALISED_DATE",
+      "severity": "info",
+      "message": "S1081 used a DD/MM/YYYY date, read as 2019-10-29.",
+      "sourceRows": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "PARTIAL_FIRST_YEAR:2016-17",
+      "code": "PARTIAL_FIRST_YEAR",
+      "severity": "info",
+      "message": "The incorporation filing is dated 2016-07-11, so FY2016-17 is taken to be the first year and may not be a full one.",
+      "sourceRows": [
+        0
+      ]
+    },
+    {
+      "id": "REPAID_BEFORE_REGISTERED:S1190",
+      "code": "REPAID_BEFORE_REGISTERED",
+      "severity": "error",
+      "message": "Loan repayment S1190 is dated 2019-06-30, before the matching loan S1102 was registered on 2020-01-20. Whether the loan is still open cannot be told.",
+      "sourceRows": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "REVISED_ACCOUNTS:2021-22",
+      "code": "REVISED_ACCOUNTS",
+      "severity": "info",
+      "message": "FY2021-22 accounts were revised in S1171. The revised figures are used; earlier ones are kept.",
+      "sourceRows": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "SUSPECT_SCALE:2023-24",
+      "code": "SUSPECT_SCALE",
+      "severity": "error",
+      "message": "FY2023-24 revenue (filed as 8.91 lakhs) is at least 10 times away from both neighbouring years. The unit may be wrong. Shown as filed, not corrected.",
+      "sourceRows": [
+        17
+      ]
+    }
+  ],
+  "rejected": []
+}
