@@ -5,13 +5,20 @@ checks `data/raw/filings.json` (the official mock input) and builds a typed reco
 tells it as a story.
 
 ## The page
-- **Opening:** every filing is a loose sheet in 3D (three.js). Scrolling sorts the sheets into years, then presses them into revenue columns. Without WebGL the same story runs with flat sheets.
-- **Year by year:** plain sentences beside a revenue and profit chart that fills in as you read, with a table view. Gaps stay gaps; a doubtful figure is drawn hollow.
-- **Data checks:** each problem, what the page does about it, and the row as filed.
-- **Ending:** the story on one sheet, stamped with how many things need checking.
+- **Opening:** the company file opens and every filing flies out as a sheet (three.js). Scrolling sorts the sheets into years, then stacks them into revenue columns. Without WebGL the same story runs with flat sheets.
+- **Year by year:** plain sentences and the year's figures beside a chart that follows the year you are reading, with a table view. Gaps stay gaps; a doubtful figure is drawn hollow.
+- **What does not add up:** each serious problem in turn, then its evidence, what the page does about it, and the row as filed.
+- **Ending:** the file closes and is stamped with the number of things to check. A one-minute summary follows: revenue by year, any two years compared, the timeline, and questions to ask. It can be printed.
 - **Your own file:** open or drop a filings JSON. It is read by the same code as the build, on your device, and is not uploaded.
 
-The design starts from SELENE, a free Scrolltide build: its palette, type and pinned, scroll-driven opening.
+Motion is reduced when the device asks for it. The pinned, scroll-driven opening started from SELENE, a free
+Scrolltide build; the palette, type and scenes are this project's own. Type is Bricolage Grotesque, Public Sans
+and IBM Plex Mono, served with the page.
+
+## How it was checked
+Type check and data tests (`npm run check`), then by script in Chromium, WebKit and Firefox at phone and
+desktop sizes: bad and very long input, keyboard, reduced motion, narrow screens and frame rate. Not tried on a
+physical phone or with a screen reader.
 
 ```bash
 npm run dev          # the page, at the address it prints
@@ -32,7 +39,7 @@ npm run build
 npm run check
 ```
 
-`check` type-checks `src/` and `web/` and runs the data tests. If you change the pipeline or the input, run `build`
+`check` type-checks `src/` and `web/`, runs the tests and builds the site. If you change the pipeline or the input, run `build`
 first: one test fails when the committed output differs from a fresh build.
 
 ## Layout

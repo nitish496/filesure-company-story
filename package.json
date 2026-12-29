@@ -10,7 +10,7 @@
     "build": "node src/build.ts data/raw/filings.json data/out/company-story.json",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web/tsconfig.json",
     "test": "node --test test/*.test.ts",
-    "check": "npm run typecheck && npm test",
+    "check": "npm run typecheck && npm test && vite build",
     "dev": "vite",
     "preview": "vite preview",
     "build:site": "npm run build && vite build"

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A company's story, told from its filings</title>
+    <meta name="description" content="A made-up company's filings turned into a year-by-year story, with revenue, profit and the problems in the data." />
+    <meta name="darkreader-lock" />
+    <meta name="theme-color" content="#a81f0e" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a81f0e'/%3E%3Cpath d='M7 23l6-8 5 4 7-11' fill='none' stroke='%23ffc247' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <style>html,body{background:#a81f0e;margin:0}
+      .sk{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw;padding:12vh 4vw}
+      .sk i{display:block;border-radius:8px;background:#ffffff1f linear-gradient(100deg,transparent 30%,#ffffff26 50%,transparent 70%) 0 0/300% 100%}
+      .sk .t{height:9vh;margin-bottom:16px;background-color:#ffc21f59}.sk .l{height:18px;margin:24px 0;width:70%}.sk .b{display:inline-block;width:128px;height:44px;margin-right:12px}
+      .sk .p{height:100%;min-height:200px}
+      .sk b{position:absolute;left:4vw;right:4vw;bottom:24px;color:#fff6e6;font:16px sans-serif;opacity:0;animation:late 0s 8s forwards}
+      @keyframes late{to{opacity:1}}
+      @media (max-width:700px){.sk{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:24px;padding:80px 16px 24px}}
+      @media (prefers-reduced-motion:no-preference){.sk i{animation:sk 1.3s linear infinite}}
+      @keyframes sk{from{background-position:100% 0}to{background-position:-50% 0}}</style>
+      <!-- og:image must become an absolute URL once the site has an address -->
+    <meta property="og:title" content="A company's filing story" />
+    <meta property="og:description" content="Nine years of one company's filings: what happened, and what does not add up" />
+    <meta property="og:image" content="/og.png" />
+  </head>
+  <body>
+    <a class="skip" href="#years">Skip to the years</a><!-- drawn by web/main.ts; design-lint-ignore: dead-anchor -->
+    <noscript><style>.sk{display:none}</style><p style="color:#fff6e6;font:16px sans-serif;padding:24px">This page needs JavaScript to show the company story.</p></noscript>
+    <div id="app"><div class="sk" role="status" aria-label="Loading the company story"><div><i class="t" style="width:80%"></i><i class="t" style="width:92%"></i><i class="t" style="width:64%"></i><i class="l"></i><i class="b"></i><i class="b"></i></div><i class="p"></i><b>Still loading. If nothing appears, check your connection and reload the page.</b></div></div>
+    <noscript><p style="padding:24px;font-family:sans-serif">This page needs JavaScript to draw the company's story.</p></noscript>
+    <script type="module" src="/web/main.ts"></script>
+  </body>
+</html>
